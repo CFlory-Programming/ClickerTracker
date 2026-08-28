@@ -75,7 +75,7 @@ body {
   color: #2a0907;
 }
 
-.topline,
+.bottomline,
 .corner-note {
   position: absolute;
   left: 48px;
@@ -142,13 +142,13 @@ body {
     padding: 22px;
   }
 
-  .topline,
+  .bottomline,
   .corner-note {
     left: 30px;
     right: 30px;
   }
 
-  .topline,
+  .bottomline,
   .corner-note {
     bottom: 22px;
   }
